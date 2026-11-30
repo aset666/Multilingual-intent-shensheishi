@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+models/xlmr_model/*
+!models/xlmr_model/PUT_MODEL_HERE.txt

@@ -1,0 +1,67 @@
+{
+  "source_size_mb": 1077.1557521820068,
+  "int8_size_mb": 832.440242767334,
+  "examples": [
+    {
+      "text": "set an alarm for seven tomorrow",
+      "original_label": "alarm_set",
+      "int8_label": "alarm_set",
+      "same_label": true,
+      "original_confidence": 0.9501491189002991,
+      "int8_confidence": 0.8893439769744873,
+      "original_ms": 32.620699843391776,
+      "int8_ms": 36.481000017374754
+    },
+    {
+      "text": "what is the weather today",
+      "original_label": "weather_query",
+      "int8_label": "weather_query",
+      "same_label": true,
+      "original_confidence": 0.9786106944084167,
+      "int8_confidence": 0.975068986415863,
+      "original_ms": 26.64110017940402,
+      "int8_ms": 25.31050005927682
+    },
+    {
+      "text": "play some music",
+      "original_label": "play_music",
+      "int8_label": "play_music",
+      "same_label": true,
+      "original_confidence": 0.8339094519615173,
+      "int8_confidence": 0.807790219783783,
+      "original_ms": 24.6049000415951,
+      "int8_ms": 20.579000003635883
+    },
+    {
+      "text": "поставь будильник на семь утра",
+      "original_label": "alarm_set",
+      "int8_label": "alarm_set",
+      "same_label": true,
+      "original_confidence": 0.9483657479286194,
+      "int8_confidence": 0.9260026216506958,
+      "original_ms": 27.306600008159876,
+      "int8_ms": 22.34270004555583
+    },
+    {
+      "text": "какая сегодня погода",
+      "original_label": "weather_query",
+      "int8_label": "weather_query",
+      "same_label": true,
+      "original_confidence": 0.9783186316490173,
+      "int8_confidence": 0.9755675792694092,
+      "original_ms": 22.4951000418514,
+      "int8_ms": 20.922499941661954
+    },
+    {
+      "text": "включи музыку",
+      "original_label": "play_music",
+      "int8_label": "play_music",
+      "same_label": true,
+      "original_confidence": 0.7781627774238586,
+      "int8_confidence": 0.6664708852767944,
+      "original_ms": 23.718400159850717,
+      "int8_ms": 21.57189999707043
+    }
+  ],
+  "note": "Run the full test set before reporting the final Macro F1."
+}
